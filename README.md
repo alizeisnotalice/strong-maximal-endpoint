@@ -35,6 +35,11 @@ The exact coefficient of the logarithmic term remains open for general inputs.
 
 ## Reproduction
 
+The upper bound on the logarithmic coefficient for the original operator has a
+[Lean 4 proof and reproducibility instructions](lean/endpoint-upper.md). This
+is the upper half of the displayed bracket, not a formal proof of the lower
+half or an identification of the exact coefficient.
+
 The repository includes the LaTeX source, a technical supplement, and a script that checks eight exact rational cases of a finite staircase example. The paper and supplement give the estimates for the operator on general inputs. [LaTeX source](paper/source/) · [Reproduction commands](verification/README.md#计算材料)
 
 ## Citation

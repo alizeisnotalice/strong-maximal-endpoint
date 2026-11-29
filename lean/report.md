@@ -1,5 +1,7 @@
 # Lean 4 formalisation status — v1 endpoint constants
 
+**Update:** The upper half of Theorem 1.1 for the original operator has a separate, unconditional [R44 formalisation](endpoint-upper.md). The report below documents the earlier development and its conditional two-sided result.
+
 Toolchain `leanprover/lean4:v4.36.0`, Mathlib pinned to `v4.36.0`
 (commit `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`), see `lakefile.lean` and
 `lake-manifest.json`.
@@ -18,8 +20,8 @@ cd lean && lake exe cache get && ./verify.sh
 In this working copy `lean/.lake/packages` is a symlink to the prebuilt Mathlib
 of the sibling archived project, which is why no download is needed here.
 
-`verify.sh` regenerates `StrongMaximal/Audit.lean` by scanning **every**
-declaration in `StrongMaximal/*.lean`, so the audit cannot drift from the
+`verify.sh` regenerates `StrongMaximal/Audit.lean` by scanning the declarations in the legacy modules imported by
+`StrongMaximal.lean`, so the audit cannot drift from the
 sources: the hand-maintained list that earlier rounds carried covered 72 of the
 226 declarations; the generated one covers all of them.
 
